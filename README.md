@@ -1,10 +1,10 @@
-# DetectFlow Parser
+# Prime Detect OSS Parser
 
-A DSL pipeline for parsing and transforming events using a flexible query-based syntax.
+A DSL pipeline for parsing and transforming events using a flexible query-based syntax. It’s part of Prime Detect OSS by SOC Prime — check out the [README](https://github.com/socprime/detectflow-main) for more details and setup instructions.
 
 ## Overview
 
-DetectFlow Parser provides a domain-specific language (DSL) for parsing and transforming event data. It supports query-based parsers and configured parsers.
+Prime Detect Parser provides a domain-specific language (DSL) for parsing and transforming event data. It supports query-based parsers and configured parsers.
 
 
 ## Quick Start
